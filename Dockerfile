@@ -9,7 +9,7 @@
 # ============================================
 # STAGE 1: Build EnvHaven VS Code Extension
 # ============================================
-FROM oven/bun:1.3.5-alpine@sha256:7156fcc0cee0194d390bfaf7f0eeda9a5e383e70cc90f31aad3a2440a033d7dc AS extension-builder
+FROM oven/bun:1.5.0-alpine@sha256:7e147893b5d516a55e86dddb9e2613c9ff255533f43d88ae870f5fc86e897645 AS extension-builder
 
 RUN apk add --no-cache nodejs npm
 
